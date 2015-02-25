@@ -4,11 +4,17 @@ My results on an old Thinkpad 410 running JRuby 1.7.18 and Java 8.
 
 There were 3 tests where the faster strategy was different to the RMI result. They were:
 
-    each-vs-for-loop: each is 1.29x slower than for. In MRI each was 1.05x faster.
+### Each vs For loop
 
-    each with index vs while: each is 1.15x faster
+each is 1.29x slower than for. In MRI each was 1.05x faster.
 
-    String concatenation: Apart from the inline concatenation which is handled by the parser (I presume), JRuby prefers the opposite ways of concatenating strings to MRI.
+### Each with index vs while
+
+each is 1.15x faster
+
+### String concatenation
+
+Apart from the inline concatenation which is handled by the parser (I presume), JRuby prefers the opposite ways of concatenating strings to MRI.
 
 ## Raw Results from rake run_benchmark
 
