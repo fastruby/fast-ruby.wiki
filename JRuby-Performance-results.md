@@ -10,6 +10,7 @@ There were 3 tests where the faster strategy was different to the RMI result. Th
 
     String concatenation: Apart from the inline concatenation which is handled by the parser (I presume), JRuby prefers the opposite ways of concatenating strings to MRI.
 
+## Raw Results from rake run_benchmark
 
     joconnor@joconnor-ThinkPad-T410:~/NetBeansProjects/github-gems/fast-ruby$ rake run_benchmark
     $ ruby -v code/general/begin-rescue-vs-respond-to.rb
