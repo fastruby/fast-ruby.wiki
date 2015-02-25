@@ -1,6 +1,6 @@
 My results on an old Thinkpad 410 running JRuby 1.7.18. Analysis to come.
 
-joconnor@joconnor-ThinkPad-T410:~/NetBeansProjects/github-gems/fast-ruby$ rake run_benchmark
+    joconnor@joconnor-ThinkPad-T410:~/NetBeansProjects/github-gems/fast-ruby$ rake run_benchmark
     $ ruby -v code/general/begin-rescue-vs-respond-to.rb
     jruby 1.7.18 (1.9.3p551) 2014-12-22 625381c on Java HotSpot(TM) 64-Bit Server VM 1.8.0_31-b13 [linux-amd64]
     Calculating -------------------------------------
