@@ -1,1 +1,1 @@
-- [`Array#reverse.index` vs `Array#size` - `Array#index` - 1](https://github.com/JuanitoFatas/fast-ruby/pull/28)
+- [`Array#reverse.index` vs `Array#size` - `Array#index` - 1](https://github.com/JuanitoFatas/fast-ruby/pull/28) @theunraveler
