@@ -2,7 +2,7 @@ My results on an old Thinkpad 410 running JRuby 1.7.18 and Java 8.
 
 ## Very preliminary results
 
-There were 3 tests where the faster strategy was different to the RMI result. They were:
+There were 3 tests where the faster strategy was different to the MRI result. They were:
 
 ### Each vs For loop
 
