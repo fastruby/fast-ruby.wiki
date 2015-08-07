@@ -16,4 +16,4 @@ talks can help write faster code, better performance.
 
 ## Articles
 
-[Patching Rails Performance](http://engineering.heroku.com/blogs/2015-08-06-patching-rails-performance/)
+- [Patching Rails Performance](http://engineering.heroku.com/blogs/2015-08-06-patching-rails-performance/)
